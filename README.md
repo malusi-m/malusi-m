@@ -43,14 +43,13 @@ I enjoy working with Java, object-oriented programming, Spring Boot, RESTful API
 
 A recipe management application combining a frontend interface with backend API development.
 
-- [**Recipe Repository**](https://github.com/malusiT/Recipe-Repository) — Frontend application for browsing and managing recipes.
-- [**Recipe API**](https://github.com/malusiT/recipe-api) — Java and Spring Boot backend for recipe management and data operations.
+- [**Recipe Repository**](https://github.com/malusi-m/Recipe-Repository) — Frontend application for browsing and managing recipes.
+- [**Recipe API**](https://github.com/malusi-m/recipe-api) — Java and Spring Boot backend for recipe management and data operations.
 
 **Java CLI Applications**
 
-- [**Task Tracker**](https://github.com/malusiT/Task-Tracker) — Command-line task management application.
-- [**Expense Tracker**](https://github.com/malusiT/CLI-expense-tracker) — Command-line expense tracking application.
-- [**Banking App**](https://github.com/malusiT/Java-Banking-App-Autoboxing-Challenge) — Java banking application.
+- [**Task Tracker**](https://github.com/malusi-m/Task-Tracker) — Command-line task management application.
+- [**Expense Tracker**](https://github.com/malusi-m/CLI-expense-tracker) — Command-line expense tracking application.
 
 ---
 
